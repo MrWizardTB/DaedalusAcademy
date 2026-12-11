@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/banner.svg" alt="Daedalus Academy" width="100%"></p>
+
 <p align="center">
   <img src="brand/icon-64.png" alt="" width="40" align="middle">&nbsp;
   <b>Daedalus Academy</b>: learn to program, one chapter at a time.
